@@ -9,7 +9,7 @@
 
 ### 🧠 About Me
 
-* 🧑‍💻 Full Stack Developer Intern working on **Java, Spring Boot & React**, from build to deployment.
+* 🧑‍💻 Full Stack Developer Intern working on ** Python, Java, Spring Boot & React**, from build to deployment.
 * ⚙️ Working with **Azure Cloud, Docker, Linux/VPS, and GitHub Actions CI/CD**.
 * 🔭 Interested in cloud infrastructure, deployment automation, and backend reliability.
 * 🌐 Corner of the internet → [kavitavidhate.netlify.app](https://kavitavidhate.netlify.app)
